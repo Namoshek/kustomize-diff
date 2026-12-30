@@ -4,7 +4,7 @@ import (
 	"maps"
 	"slices"
 
-	"github.com/hashicorp/go-set"
+	"github.com/hashicorp/go-set/v3"
 )
 
 // Filters all common manifests with identical content from the given manifest maps.
